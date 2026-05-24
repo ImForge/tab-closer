@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      body {
+        width: 250px;
+        padding: 16px;
+        font-family: Arial, sans-serif;
+        background: #1a1a2e;
+        color: #eee;
+      }
+
+      h2 {
+        margin: 0 0 12px;
+        font-size: 16px;
+        color: #e94560;
+      }
+
+      button {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 10px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: bold;
+        background: #e94560;
+        color: white;
+        transition: opacity 0.2s;
+      }
+
+      button:hover {
+        opacity: 0.85;
+      }
+
+      .row {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        margin-bottom: 10px;
+      }
+
+      input {
+        width: 60px;
+        padding: 8px;
+        border-radius: 6px;
+        border: 1px solid #444;
+        background: #0f3460;
+        color: white;
+        font-size: 14px;
+        text-align: center;
+      }
+
+      .row button {
+        flex: 1;
+        margin: 0;
+      }
+
+      #status {
+        font-size: 12px;
+        color: #aaa;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Tab Closer</h2>
+
+    <!-- Button 1: Close ALL tabs except current -->
+    <button id="closeAll">Close All Other Tabs</button>
+
+    <!-- Button 2: Close first N tabs -->
+    <div class="row">
+      <input type="number" id="tabCount" value="15" min="1" />
+      <button id="closeN">Close First N Tabs</button>
+    </div>
+
+    <div id="status"></div>
+
+    <!-- Load the popup logic -->
+    <script src="popup.js"></script>
+  </body>
+</html>
